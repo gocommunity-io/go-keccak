@@ -1,3 +1,3 @@
-module github.com/filecoin-project/go-keccak
+module gocommunity.io/go-keccak
 
 go 1.24

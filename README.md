@@ -24,7 +24,7 @@ which vendors the same upstream code for the same reason.
 ## Usage
 
 ```go
-import "github.com/filecoin-project/go-keccak"
+import "gocommunity.io/go-keccak"
 
 h := keccak.NewLegacyKeccak256()
 h.Write(data)
